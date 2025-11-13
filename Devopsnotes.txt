@@ -1,0 +1,16 @@
+To install Git
+
+https://git-scm.com/install/windows
+
+download Git for Windows/x64 Setup.
+
+Double click and go to next with default values until install, then install.
+
+open cmd and fire 
+>git --version
+git version 2.51.2.windows.1
+
+centralized version control system (CVCS)
+
+
+
