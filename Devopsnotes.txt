@@ -12,5 +12,6 @@ git version 2.51.2.windows.1
 
 centralized version control system (CVCS)
 
+Decentralized version control system (DVCS)
 
 
